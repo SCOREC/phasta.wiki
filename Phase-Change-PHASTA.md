@@ -1,7 +1,7 @@
 ##Obtain PHASTA  
-$ mkdir phasta  
-$ cd phasta  
-$ git clone https://github.com/SCOREC/phasta.git phasta  
+    $ mkdir phasta  
+    $ cd phasta  
+    $ git clone https://github.com/SCOREC/phasta.git phasta  
 
 ##Build on SCOREC account  
 Open an editor and put save the following lines CMake input into config.sh: 
@@ -19,11 +19,12 @@ Open an editor and put save the following lines CMake input into config.sh:
     -DPHASTA_TESTING=ON \
     ..
 
-$ mkdir build  
-$ cd build  
-$ module load mpich3  
-$ ../config.sh  
-$ make  
+Then:
+    $ mkdir build  
+    $ cd build  
+    $ module load mpich3  
+    $ ../config.sh  
+    $ make  
 
 The build process will make this executable:  
 build/bin/phastaC.exe  
@@ -32,10 +33,10 @@ build/bin/phastaC.exe
 
 ##Running a phase change case  
 Example of running a Stefan problem  
-$ mkdir -p stefan-case/run  
-$ cd stefan-case/run  
-$ cp -r /lore/shamse/projects/arofsi/phastaTestCases/stefanProblem/setup/runChef/1-procs_case .  
-$ cp -r /lore/shamse/projects/arofsi/phastaTestCases/stefanProblem/setup/runChef/solver.inp .  
+    $ mkdir -p stefan-case/run  
+    $ cd stefan-case/run  
+    $ cp -r /lore/shamse/projects/arofsi/phastaTestCases/stefanProblem/setup/runChef/1-procs_case .  
+    $ cp -r /lore/shamse/projects/arofsi/phastaTestCases/stefanProblem/setup/runChef/solver.inp .  
 
 Also copy this file from the source code into the run directory:  
 $ cp $PHASTA_SRC/phSolver/common/input.config .  
