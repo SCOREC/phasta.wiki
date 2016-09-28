@@ -20,6 +20,7 @@ Open an editor and put save the following lines CMake input into config.sh:
     ..
 
 Then:  
+
     $ mkdir build  
     $ cd build  
     $ module load mpich3  
