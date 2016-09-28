@@ -39,8 +39,8 @@ Example of running a Stefan problem
     $ cp -r /lore/shamse/projects/arofsi/phastaTestCases/stefanProblem/setup/runChef/solver.inp .  
 
 Also copy this file from the source code into the run directory:  
-$ cp $PHASTA_SRC/phSolver/common/input.config .  
+    $ cp $PHASTA_SRC/phSolver/common/input.config .  
 
-$ module load mpich3  
-$ ln -s $PHASTA_SRC/build/bin/phastaC.exe  
-$ mpirun -np 1 ./phasta  
+    $ module load mpich3  
+    $ ln -s $PHASTA_SRC/build/bin/phastaC.exe  
+    $ mpirun -np 1 ./phasta  
