@@ -19,7 +19,7 @@ Open an editor and put save the following lines CMake input into config.sh:
     -DPHASTA_TESTING=ON \
     ..
 
-Then:
+Then:  
     $ mkdir build  
     $ cd build  
     $ module load mpich3  
@@ -33,12 +33,14 @@ build/bin/phastaC.exe
 
 ##Running a phase change case  
 Example of running a Stefan problem  
+
     $ mkdir -p stefan-case/run  
     $ cd stefan-case/run  
     $ cp -r /lore/shamse/projects/arofsi/phastaTestCases/stefanProblem/setup/runChef/1-procs_case .  
     $ cp -r /lore/shamse/projects/arofsi/phastaTestCases/stefanProblem/setup/runChef/solver.inp .  
 
 Also copy this file from the source code into the run directory:  
+
     $ cp $PHASTA_SRC/phSolver/common/input.config .  
 
     $ module load mpich3  
