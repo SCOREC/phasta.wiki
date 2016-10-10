@@ -23,7 +23,7 @@ Then:
 
     $ mkdir build  
     $ cd build  
-    $ module load mpich3  
+    $ module load mpich3/latest cmake/latest gcc/4.9.2  
     $ ../config.sh  
     $ make  
 
