@@ -35,15 +35,14 @@ build/bin/phastaC.exe
 ##Running a phase change case  
 Example of running a Stefan problem  
 
-    $ mkdir -p stefan-case/run  
-    $ cd stefan-case/run  
-    $ cp -r /lore/shamse/projects/arofsi/phastaTestCases/stefanProblem/setup/runChef/1-procs_case .  
-    $ cp -r /lore/shamse/projects/arofsi/phastaTestCases/stefanProblem/setup/runChef/solver.inp .  
+    $ mkdir -p test_case/run  
+    $ cd test_case/run  
+    $ cp -r /lore/shamse/projects/arofsi/phaseChangePHASTA_RegressionTests/staticBubble/chef/8-procs_case .  
+    $ cp -r /lore/shamse/projects/arofsi/phaseChangePHASTA_RegressionTests/staticBubble/run/solver.inp .  
 
 Also copy this file from the source code into the run directory:  
-
-    $ cp $PHASTA_SRC/phSolver/common/input.config .  
+    $ cp ${PHASTA_DIR}/phSolver/common/input.config .  
 
     $ module load mpich3  
     $ ln -s $PHASTA_SRC/build/bin/phastaC.exe  
-    $ mpirun -np 1 ./phasta  
+    $ mpirun -np 8 ./phasta  
