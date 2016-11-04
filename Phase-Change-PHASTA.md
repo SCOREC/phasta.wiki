@@ -43,6 +43,6 @@ Example of running a Stefan problem
 Also copy this file from the source code into the run directory:  
     $ cp ${PHASTA_DIR}/phSolver/common/input.config .  
 
-    $ module load mpich3  
+    $ module load mpich3/latest gcc/4.9.2  
     $ ln -s $PHASTA_SRC/build/bin/phastaC.exe  
     $ mpirun -np 8 ./phasta  
