@@ -5,7 +5,7 @@
 
 ##Config (SCOREC)  
 Open an editor and put save the following lines CMake input into config.sh: 
-
+  
     #!/bin/bash -e
 
     cmake \
@@ -22,7 +22,7 @@ Open an editor and put save the following lines CMake input into config.sh:
 ##Config (drp)  
     module load cmake/3.3.2 gcc/6.2.0_1 openmpi/2.0.1_1  
 
-CMake input 
+CMake input  
     #!/bin/bash -e
 
     cmake \  
