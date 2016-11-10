@@ -3,7 +3,7 @@
     $ cd phasta  
     $ git clone https://github.com/SCOREC/phasta.git phasta  
 
-##Build on SCOREC account  
+##Config (SCOREC)  
 Open an editor and put save the following lines CMake input into config.sh: 
 
     #!/bin/bash -e
@@ -19,7 +19,23 @@ Open an editor and put save the following lines CMake input into config.sh:
     -DPHASTA_TESTING=ON \
     ..
 
-Then:  
+##Config (drp)  
+    module load cmake/3.3.2 gcc/6.2.0_1 openmpi/2.0.1_1  
+
+CMake input 
+    #!/bin/bash -e
+
+    cmake \  
+    -DCMAKE_C_COMPILER=mpicc \  
+    -DCMAKE_CXX_COMPILER=mpicxx \  
+    -DCMAKE_Fortran_COMPILER=mpif90 \  
+    -DCMAKE_Fortran_FLAGS="" \  
+    -DCMAKE_BUILD_TYPE=Release \  
+    -DPHASTA_INCOMPRESSIBLE=OFF \  
+    -DPHASTA_COMPRESSIBLE=ON \  
+    ..
+
+##Build  
 
     $ mkdir build  
     $ cd build  
