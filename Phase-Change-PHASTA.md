@@ -20,7 +20,8 @@ Open an editor and put save the following lines CMake input into config.sh:
     ..
 
 ##Config (drp)  
-Also see this: [DRP cluster](https://secure.cci.rpi.edu/wiki/index.php?title=DRP_Cluster)
+Also see this: [DRP cluster](https://secure.cci.rpi.edu/wiki/index.php?title=DRP_Cluster)  
+
 load these modules:  
 
     module load cmake/3.3.2 gcc/6.2.0_1 openmpi/2.0.1_1  
@@ -91,9 +92,19 @@ You will need a script for job submission on drp. Details of job submission usin
     ln -snf /usr/lib64/libslurm.so.30 libslurm.so.26
     export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$PWD
 
-    phasta_dir=/gpfs/u/home/WCFD/WCFDehsh/barn/codes/phaseChangePHASTA
-    build_dir=/gpfs/u/home/WCFD/WCFDehsh/scratch/arofsi/phastaTestCases/phasta-exe/build-drp-openmpi
+    build_dir=PATH_TO_phaseChangePHASTA/build
     exe=$build_dir/bin/phastaC.exe
 
     mpirun -n $NPROCS $exe
 
+Put your script in a file (e.g. job.sh) and give it execution mode:  
+
+    $ chmod u+x job.sh  
+
+To submit the job you will need to run sbatch command:  
+
+    $ sbatch job.sh
+
+To check the job status:  
+
+    $ squeue  
