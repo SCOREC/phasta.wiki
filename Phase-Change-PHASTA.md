@@ -23,8 +23,8 @@ Open an editor and put save the following lines CMake input into config.sh:
     module load cmake/3.3.2 gcc/6.2.0_1 openmpi/2.0.1_1  
 
 CMake input  
-    #!/bin/bash -e
-
+    #!/bin/bash -e  
+  
     cmake \  
     -DCMAKE_C_COMPILER=mpicc \  
     -DCMAKE_CXX_COMPILER=mpicxx \  
