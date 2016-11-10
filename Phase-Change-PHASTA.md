@@ -62,6 +62,7 @@ Example of running a Stefan problem
     $ cp -r /lore/shamse/projects/arofsi/phaseChangePHASTA_RegressionTests/staticBubble/run/solver.inp .  
 
 Also copy this file from the source code into the run directory:  
+
     $ cp ${PHASTA_DIR}/phSolver/common/input.config .  
 
     $ module load mpich3/latest gcc/4.9.2  
