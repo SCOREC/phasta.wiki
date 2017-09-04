@@ -1,4 +1,6 @@
-<img src="https://github.com/SCOREC/phasta/wiki/images/topology_wiki.png" width="600">
+<img src="https://github.com/SCOREC/phasta/wiki/images/topology_wiki_interior.png" width="450">
+  
+<img src="https://github.com/SCOREC/phasta/wiki/images/topology_wiki_boundary.png" width="450">
 
 The ordering of different types of elements is shown in the above picture. The ordering of same type interior and boundary/interface element is the same. The first vertex is always on the boundary/interface if it is a boundary/interface element. 
 
