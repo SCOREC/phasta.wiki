@@ -1,7 +1,0 @@
-environment:
-
-config:
-
-make:
-
-run:
