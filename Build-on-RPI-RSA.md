@@ -25,7 +25,8 @@ make -j8
 ```
 
 ## run
-
+For `mvapich2`, it has to use `srun` to run the executable. For more details, see this page:
+[Modules](https://secure.cci.rpi.edu/wiki/index.php?title=Modules)
 ```
 #!/bin/sh
 #SBATCH -J phasta
